@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>CL 2026 Gerçekçi Hikaye Simülatörü</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #020617; color: #f8fafc; margin: 0; padding: 20px; line-height: 1.6; }
+        .container { max-width: 900px; margin: auto; background: #0f172a; padding: 30px; border-radius: 20px; box-shadow: 0 10px 50px rgba(0,0,0,0.8); border: 1px solid #1e293b; }
+        h1 { text-align: center; color: #38bdf8; text-transform: uppercase; letter-spacing: 3px; border-bottom: 2px solid #38bdf8; padding-bottom: 10px; }
+        .btn-box { text-align: center; margin: 25px 0; }
+        button { background: #38bdf8; color: #0f172a; border: none; padding: 15px 40px; font-size: 18px; font-weight: bold; border-radius: 50px; cursor: pointer; transition: 0.3s; }
+        button:hover { background: #7dd3fc; transform: scale(1.05); }
+        .story-section { margin-top: 30px; display: none; }
+        .stage { background: rgba(255,255,255,0.03); padding: 20px; border-radius: 12px; margin-bottom: 20px; border-left: 5px solid #38bdf8; }
+        .stage h3 { margin-top: 0; color: #7dd3fc; }
+        .match { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .score { font-weight: bold; color: #fbbf24; }
+        .highlight-text { font-style: italic; color: #94a3b8; font-size: 0.9em; margin-top: 5px; display: block; }
+        .final-box { background: linear-gradient(135deg, #1e40af 0%, #1e1b4b 100%); padding: 30px; border-radius: 15px; text-align: center; border: 2px solid #38bdf8; margin-top: 30px; }
+        .winner-title { font-size: 2.5em; color: #fbbf24; margin: 10px 0; text-shadow: 0 0 15px rgba(251,191,36,0.5); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🏆 CL 2026 ANALİZ MOTORU</h1>
+    <div class="btn-box">
+        <button onclick="showStory()">SÜRECİ SİMÜLE ET</button>
+    </div>
+
+    <div id="story" class="story-section">
+        <div class="stage">
+            <h3>📊 Lig Aşaması Final Tablosu (Ocak 2026)</h3>
+            <div class="match"><span>1. Man. City</span> <span class="score">20 Puan</span></div>
+            <div class="match"><span>2. Arsenal</span> <span class="score">19 Puan</span></div>
+            <div class="match"><span>3. Real Madrid</span> <span class="score">18 Puan</span></div>
+            <div class="match"><span>14. Galatasaray</span> <span class="score">13 Puan</span></div>
+            <span class="highlight-text">Analiz: City ve Arsenal ligi domine ederken, Real Madrid klasik "enerji tasarrufu" modunda bitirdi.</span>
+        </div>
+
+        <div class="stage">
+            <h3>⚔️ Play-Off Turu (Şubat 2026)</h3>
+            <div class="match"><span>Galatasaray - Napoli</span> <span class="score">1-1 / 2-1</span></div>
+            <span class="highlight-text">Hikaye: Osimhen, eski takımı Napoli'yi RAMS Park'ta 88. dakikada yıktı!</span>
+            <div class="match"><span>Barcelona - PSV</span> <span class="score">4-0 / 2-1</span></div>
+        </div>
+
+        <div class="stage">
+            <h3>🚀 Son 16 Turu (Mart 2026)</h3>
+            <div class="match"><span>Real Madrid - Galatasaray</span> <span class="score">3-1 / 2-2</span></div>
+            <span class="highlight-text">Analiz: Galatasaray İstanbul'da direndi ama Madrid'in tecrübesi geçit vermedi.</span>
+            <div class="match"><span>Man. City - Dortmund</span> <span class="score">4-0 (Toplam)</span></div>
+        </div>
+
+        <div class="stage">
+            <h3>🌪️ Çeyrek ve Yarı Final</h3>
+            <div class="match"><span>Man. City - Inter (Çeyrek)</span> <span class="score">2-1 (Toplam)</span></div>
+            <div class="match"><span>Real Madrid - Man. City (Yarı)</span> <span class="score">2-2 / 1-0 (Uzt)</span></div>
+            <span class="highlight-text">Hikaye: Madrid, City'yi yine imkansız bir savunma ve tek kontratakla eledi.</span>
+        </div>
+
+        <div id="final-box" class="final-box">
+            <h2>🏆 BÜYÜK FİNAL (MÜNİH)</h2>
+            <p style="font-size: 1.2em;">Real Madrid vs Liverpool</p>
+            <div class="winner-title">2 - 1</div>
+            <h3>ŞAMPİYON: REAL MADRID</h3>
+            <span class="highlight-text">Maçın Hikayesi: 90+2'de Bellingham'ın golüyle kupa 16. kez Madrid'e gitti!</span>
+        </div>
+    </div>
+</div>
+
+<script>
+    function showStory() {
+        document.getElementById('story').style.display = 'block';
+        window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
